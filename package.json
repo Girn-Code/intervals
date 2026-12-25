@@ -1,0 +1,10 @@
+{
+  "name": "intervals",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "stamp": "node stamp.js",
+    "start": "npx --yes http-server . -p 8080 -c-1"
+  }
+}
